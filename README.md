@@ -425,7 +425,7 @@ How can you use this paper in your own research?
 ````markdown
 # Task-01: Paper Reading and Summary
 
-**Name:** Habiba Binte Faruk
+**Name:** afm jarif
 **Research Group:** Green AI
 
 ## Paper Details
