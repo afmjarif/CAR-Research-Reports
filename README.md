@@ -96,6 +96,17 @@ CAR-Research-Reports/
 5. Write your report in the big editor box (see the [demo report](#7-demo-task-report)).
 6. Click **Commit changes** (see the next section).
 
+### How to Upload PDF / Other Files into a Folder
+
+1. **Open the repository** on GitHub.
+2. Click the **Add file** button (top-right of the file list).
+4. From the dropdown, click **Upload files**.
+5. **Drag & drop** your PDF (or other file) into the upload area,
+   **or** click **choose your files** to browse and select it.
+6. Scroll down to the **Commit changes** section.
+7. Enter a short **commit message**.
+8. Click **Commit changes**.
+
 ### Add more tasks later
 
 Open the `Reports-of-Tasks` folder, click **Add file > Create new file**, and name it `Task-02-Report.md`, `Task-03-Report.md`, and so on.
